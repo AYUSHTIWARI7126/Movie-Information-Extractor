@@ -4,6 +4,12 @@ An AI-powered Movie Information Extractor built using LangChain, Mistral AI, and
 
 ---
 
+## 🌐 Live Demo
+
+🔗 [Try the App Here](https://movie-information-extractor.streamlit.app/)
+
+---
+
 ## 🚀 Features
 
 - Extract movie title
