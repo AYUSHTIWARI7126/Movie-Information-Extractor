@@ -79,4 +79,4 @@ Movie-Information-Extractor/
 
 ## 👨‍💻 Author
 
-Ayush Tiwaris
+Ayush Tiwari
